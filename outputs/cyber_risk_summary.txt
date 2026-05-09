@@ -1,0 +1,22 @@
+
+    Cyber-Human Risk Strategic Assessment
+    =====================================
+    Total Records Analyzed: 500
+    Overall Organization Risk Score: 45.17
+    
+    Departmental Risk Ranking:
+                Risk_Score  Phishing_Click_Rate  Security_Training_Score
+Department                                                          
+HR           49.489091             0.563455                66.509091
+Operations   45.136735             0.504082                67.163265
+Support      44.840541             0.510811                69.720721
+Finance      43.714000             0.478300                65.890000
+IT           41.575309             0.473457                71.888889
+    
+    Critical Vulnerabilities Identified:
+    - Number of High-Risk Employees: 72
+    - Employees with Critical Risk & High Access: 34
+    
+    Recommendation:
+    The HR department requires immediate Psychological First Aid and Security Awareness Training.
+    
